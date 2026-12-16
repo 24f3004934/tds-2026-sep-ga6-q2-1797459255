@@ -1,0 +1,1 @@
+Automated script using Playwright to extract chart revenue data and output report.json.
